@@ -1,0 +1,7 @@
+[
+    {
+        "filename": "anomaly_0.npy",
+        "true_label": 1,
+        "label_str": "Anomalous",
+        "windows_count": 61,
+        "mean_error": 

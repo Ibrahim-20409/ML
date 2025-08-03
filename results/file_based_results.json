@@ -1,0 +1,38 @@
+{
+    "approach": "file_based_individual_processing",
+    "total_files": 11713,
+    "normal_files": 1090,
+    "anomaly_files": 10623,
+    "total_windows": 714493,
+    "normal_windows": 66490,
+    "anomaly_windows": 648003,
+    "threshold": 0.021809229627251625,
+    "threshold_percentile": 95,
+    "best_aggregation_method": "max_error",
+    "file_level_results": {
+        "accuracy": 0.9005378639118927,
+        "precision": 0.9123648412975236,
+        "recall": 0.9849383413348395,
+        "f1_score": 0.9472635915078539
+    },
+    "aggregation_comparison": {
+        "mean_error": {
+            "accuracy": 0.24007513019721677,
+            "precision": 0.9994199535962877,
+            "recall": 0.16219523675044714,
+            "f1_score": 0.2790961367133717
+        },
+        "max_error": {
+            "accuracy": 0.9005378639118927,
+            "precision": 0.9123648412975236,
+            "recall": 0.9849383413348395,
+            "f1_score": 0.9472635915078539
+        },
+        "percentile_95_error": {
+            "accuracy": 0.8601553829078802,
+            "precision": 0.9306873741731377,
+            "recall": 0.9138661395086134,
+            "f1_score": 0.9222000569962953
+        }
+    }
+}

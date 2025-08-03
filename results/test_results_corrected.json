@@ -1,0 +1,425 @@
+{
+    "labeling_rule": "Normal: 22-11708, Anomaly: 0-21 + 11709+",
+    "threshold": 0.021810021251440048,
+    "accuracy": 0.6384905100539824,
+    "precision": 0.0026542157470551765,
+    "recall": 0.43190416141235816,
+    "f1_score": 0.005276008410804649,
+    "roc_auc": 0.5434041813359345,
+    "pr_auc": 0.002484191238406601,
+    "optimal_threshold": 0.022312529385089874,
+    "normal_error_mean": 0.019513782113790512,
+    "normal_error_std": 0.01051836647093296,
+    "anomaly_error_mean": 0.020968614146113396,
+    "anomaly_error_std": 0.010505293495953083,
+    "test_samples_total": 714493,
+    "test_samples_normal": 712907,
+    "test_samples_anomaly": 1586,
+    "anomaly_ratio": 0.0022197558268590455,
+    "true_negatives": 455512,
+    "true_positives": 685,
+    "false_positives": 257395,
+    "false_negatives": 901,
+    "file_analysis": [
+        {
+            "filename": "anomaly_0.npy",
+            "file_num": 0,
+            "label": 1,
+            "label_str": "Anomalous",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_1.npy",
+            "file_num": 1,
+            "label": 1,
+            "label_str": "Anomalous",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10.npy",
+            "file_num": 10,
+            "label": 1,
+            "label_str": "Anomalous",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_100.npy",
+            "file_num": 100,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10000.npy",
+            "file_num": 10000,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10003.npy",
+            "file_num": 10003,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10004.npy",
+            "file_num": 10004,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10005.npy",
+            "file_num": 10005,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10008.npy",
+            "file_num": 10008,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10009.npy",
+            "file_num": 10009,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_1001.npy",
+            "file_num": 1001,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10010.npy",
+            "file_num": 10010,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10011.npy",
+            "file_num": 10011,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10012.npy",
+            "file_num": 10012,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10013.npy",
+            "file_num": 10013,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10014.npy",
+            "file_num": 10014,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10015.npy",
+            "file_num": 10015,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10016.npy",
+            "file_num": 10016,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10017.npy",
+            "file_num": 10017,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10018.npy",
+            "file_num": 10018,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10019.npy",
+            "file_num": 10019,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_1002.npy",
+            "file_num": 1002,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10020.npy",
+            "file_num": 10020,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10021.npy",
+            "file_num": 10021,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10022.npy",
+            "file_num": 10022,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10023.npy",
+            "file_num": 10023,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10024.npy",
+            "file_num": 10024,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10025.npy",
+            "file_num": 10025,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10026.npy",
+            "file_num": 10026,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10027.npy",
+            "file_num": 10027,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10028.npy",
+            "file_num": 10028,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10029.npy",
+            "file_num": 10029,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_1003.npy",
+            "file_num": 1003,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10030.npy",
+            "file_num": 10030,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10031.npy",
+            "file_num": 10031,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10032.npy",
+            "file_num": 10032,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10033.npy",
+            "file_num": 10033,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10035.npy",
+            "file_num": 10035,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10037.npy",
+            "file_num": 10037,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10038.npy",
+            "file_num": 10038,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10039.npy",
+            "file_num": 10039,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_1004.npy",
+            "file_num": 1004,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10040.npy",
+            "file_num": 10040,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10041.npy",
+            "file_num": 10041,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10042.npy",
+            "file_num": 10042,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10043.npy",
+            "file_num": 10043,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10044.npy",
+            "file_num": 10044,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10045.npy",
+            "file_num": 10045,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10046.npy",
+            "file_num": 10046,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        },
+        {
+            "filename": "anomaly_10047.npy",
+            "file_num": 10047,
+            "label": 0,
+            "label_str": "Normal",
+            "data_length": 512,
+            "windows_created": 61
+        }
+    ]
+}

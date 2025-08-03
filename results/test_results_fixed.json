@@ -1,0 +1,22 @@
+{
+    "threshold": 0.021810021251440048,
+    "accuracy": 0.4495819563826726,
+    "precision": 0.9903902975995056,
+    "recall": 0.39570341495332584,
+    "f1_score": 0.5654752190960936,
+    "roc_auc": 0.7698450295969713,
+    "pr_auc": 0.9698950274178144,
+    "optimal_threshold": 0.0011239248560741544,
+    "normal_error_mean": 0.011334283277392387,
+    "normal_error_std": 0.005741397384554148,
+    "anomaly_error_mean": 0.020384225994348526,
+    "anomaly_error_std": 0.010569469071924686,
+    "test_samples_total": 715954,
+    "test_samples_normal": 67951,
+    "test_samples_anomaly": 648003,
+    "anomaly_ratio": 0.9050902711626725,
+    "true_negatives": 65463,
+    "true_positives": 256417,
+    "false_positives": 2488,
+    "false_negatives": 391586
+}
